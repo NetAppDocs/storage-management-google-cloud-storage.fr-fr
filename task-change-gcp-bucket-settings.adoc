@@ -31,6 +31,7 @@ image:screenshot-edit-gcp-bucket.png["Une capture d'écran montrant comment sél
 
 
 
+[[change-the-storage-class]]
 == Changer la classe de stockage
 
 La section Classe de stockage vous permet d'effectuer uniquement certaines modifications :
@@ -43,6 +44,7 @@ Les objets qui étaient dans une classe différente resteront dans cette classe,
 
 
 
+[[add-or-change-labels-for-objects-in-the-bucket]]
 == Ajouter ou modifier les étiquettes des objets dans le bucket
 
 Les étiquettes sont des métadonnées que vous pouvez utiliser pour regrouper des ressources afin d'identifier des applications, des environnements, des régions, des fournisseurs de cloud, etc.  Les étiquettes se composent d'une clé et d'une valeur.  Vous pouvez ajouter des étiquettes à un bucket afin que les étiquettes soient appliquées aux objets lorsqu'ils sont ajoutés au bucket.  Vous pouvez également modifier et supprimer des étiquettes et des valeurs d’étiquettes.
@@ -51,6 +53,7 @@ Après avoir ajouté ou modifié une étiquette, cliquez sur *Appliquer* pour en
 
 
 
+[[change-whether-turbo-replication-is-enabled-in-dual-region-locations]]
 == Modifier si la réplication turbo est activée dans les emplacements à deux régions
 
 Si le bucket se trouve dans un emplacement à double région, vous pouvez activer ou désactiver l'activation ou la désactivation du mode de réplication turbo.  La « réplication turbo » vous permet de garantir la géo-redondance pour tous les objets nouvellement écrits dans un délai de 15 minutes.

@@ -4,7 +4,7 @@ permalink: task-get-help.html
 keywords: help, ticket, open support case, support, netapp support, technical support, call support, phone number, open ticket, web ticket, open an issue 
 summary: 'NetApp fournit une prise en charge de la NetApp Console de différentes manières. De nombreuses options d"auto-assistance gratuites sont disponibles 24h/24 et 7j/7, telles que des articles de la base de connaissances (KB) et un forum communautaire. Votre inscription au support inclut une assistance technique à distance via un ticket web.' 
 ---
-= Obtenir de l'aide
+= Obtenez de l'aide concernant Google Cloud Storage
 :allow-uri-read: 
 :icons: font
 :imagesdir: ./media/
@@ -15,6 +15,7 @@ NetApp fournit un support pour NetApp Console et ses services cloud de diverses 
 
 
 
+[[get-support-for-a-cloud-provider-file-service]]
 == Obtenir de l'aide pour un service de fichiers d'un fournisseur cloud
 
 Pour obtenir une assistance technique relative à un service de fichiers de fournisseur cloud, à son infrastructure ou à toute solution utilisant le service, reportez-vous à la documentation de ce produit.
@@ -28,6 +29,7 @@ Pour bénéficier d'un support technique spécifique à NetApp et à ses solutio
 
 
 
+[[use-self-support-options]]
 == Utiliser les options d'auto-assistance
 
 Ces options sont disponibles gratuitement, 24 heures sur 24, 7 jours sur 7 :
@@ -48,6 +50,7 @@ Rejoignez la communauté NetApp Console pour suivre les discussions en cours ou 
 
 
 
+[[create-a-case-with-netapp-support]]
 == Créer un dossier auprès du support NetApp
 
 En plus des options d’auto-assistance ci-dessus, vous pouvez travailler avec un spécialiste du support NetApp pour résoudre tout problème après avoir activé le support.
@@ -104,6 +107,7 @@ Cette erreur peut signifier que le compte NSS et la société d'enregistrement �
 
 
 
+[[manage-your-support-cases]]
 == Gérez vos cas d'assistance
 
 Vous pouvez afficher et gérer les cas d'assistance actifs et résolus directement depuis la console. Vous pouvez gérer les cas associés à votre compte NSS et à votre entreprise.
